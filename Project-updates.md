@@ -10,6 +10,6 @@
 ## **We also made a prototype app, which was used to demonstrate how the actual app might look in the end and integrated one function to save the licence plates, that were inserted when first time the app was opened, also made it possible to delete all licence plates which few touches.**
 ----------------------------------------------------------------------------------------------------------------------------
 # Another update
-## On 2018-05-10 we're working on the remaining few parts of the project, almost finishing it. Only few tweaks are needed and were finished! **
+## On 2018-05-10 we're working on the remaining few parts of the project, almost finishing it. Only few tweaks are needed and were finished! 
 
 ## **Also, were planning to release it to public on 2018-06-30.**
